@@ -1,0 +1,7 @@
+set circuit1 [readnet spice /home/mahmoudhafez3/work/fifo/runs/wokwi/64-magic-spiceextraction/tt_um_example.spice]
+set circuit2 [readnet verilog /dev/null]
+puts "Reading SPICE netlist file '/home/mahmoudhafez3/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice'..."
+readnet spice /home/mahmoudhafez3/pdk/ciel/gf180mcu/versions/54435919abffb937387ec956209f9cf5fd2dfbee/gf180mcuD/libs.ref/gf180mcu_fd_sc_mcu7t5v0/spice/gf180mcu_fd_sc_mcu7t5v0.spice $circuit2
+puts "Reading Verilog netlist file '/home/mahmoudhafez3/work/fifo/runs/wokwi/52-openroad-fillinsertion/tt_um_example.pnl.v'..."
+readnet verilog /home/mahmoudhafez3/work/fifo/runs/wokwi/52-openroad-fillinsertion/tt_um_example.pnl.v $circuit2
+lvs "$circuit1 tt_um_example" "$circuit2 tt_um_example" /nix/store/8y4m6wgn5kqlbig1qwnwbxijqqp0jwib-python3-3.13.9-env/lib/python3.13/site-packages/librelane/scripts/netgen/setup.tcl /home/mahmoudhafez3/work/fifo/runs/wokwi/66-netgen-lvs/reports/lvs.netgen.rpt -blackbox -json

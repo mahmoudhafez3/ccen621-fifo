@@ -1,0 +1,90 @@
+
+===========================================================================
+report_checks -unconstrained
+===========================================================================
+======================= min_ff_n40C_3v60 Corner ===================================
+
+Startpoint: uio_in[2] (input port clocked by clk)
+Endpoint: uo_out[7] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+Fanout         Cap        Slew       Delay        Time   Description
+---------------------------------------------------------------------------------------------
+                                  0.000000    0.000000   clock clk (rise edge)
+                                  0.000000    0.000000   clock network delay (propagated)
+                                  4.000000    4.000000 v input external delay
+     1    0.006669    0.072487    0.033628    4.033628 v uio_in[2] (in)
+                                                         uio_in[2] (net)
+                      0.072487    0.000000    4.033628 v input11/I (gf180mcu_fd_sc_mcu7t5v0__dlyb_1)
+     2    0.015819    0.247784    0.934665    4.968293 v input11/Z (gf180mcu_fd_sc_mcu7t5v0__dlyb_1)
+                                                         net11 (net)
+                      0.247784    0.000260    4.968553 v _38_/A1 (gf180mcu_fd_sc_mcu7t5v0__xor2_2)
+     3    0.027108    0.236716    0.582799    5.551352 ^ _38_/Z (gf180mcu_fd_sc_mcu7t5v0__xor2_2)
+                                                         _08_ (net)
+                      0.236717    0.000396    5.551748 ^ _46_/A2 (gf180mcu_fd_sc_mcu7t5v0__nand2_2)
+     1    0.020211    0.264103    0.148059    5.699807 v _46_/ZN (gf180mcu_fd_sc_mcu7t5v0__nand2_2)
+                                                         _14_ (net)
+                      0.264103    0.000440    5.700247 v _47_/B1 (gf180mcu_fd_sc_mcu7t5v0__oai221_4)
+     3    0.034970    0.678053    0.482772    6.183019 ^ _47_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai221_4)
+                                                         _15_ (net)
+                      0.678053    0.000715    6.183733 ^ _58_/B1 (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+     2    0.016214    0.354842    0.249720    6.433454 v _58_/ZN (gf180mcu_fd_sc_mcu7t5v0__aoi221_4)
+                                                         _24_ (net)
+                      0.354842    0.000329    6.433783 v _62_/A1 (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+     1    0.007516    0.326675    0.298724    6.732506 ^ _62_/ZN (gf180mcu_fd_sc_mcu7t5v0__oai21_1)
+                                                         _27_ (net)
+                      0.326675    0.000077    6.732584 ^ _63_/A3 (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
+     1    0.078680    0.376594    0.635593    7.368176 v _63_/Z (gf180mcu_fd_sc_mcu7t5v0__xor3_2)
+                                                         uo_out[7] (net)
+                      0.376639    0.002433    7.370609 v uo_out[7] (out)
+                                              7.370609   data arrival time
+
+                                 20.000000   20.000000   clock clk (rise edge)
+                                  0.000000   20.000000   clock network delay (propagated)
+                                 -0.250000   19.750002   clock uncertainty
+                                  0.000000   19.750002   clock reconvergence pessimism
+                                 -4.000000   15.750001   output external delay
+                                             15.750001   data required time
+---------------------------------------------------------------------------------------------
+                                             15.750001   data required time
+                                             -7.370609   data arrival time
+---------------------------------------------------------------------------------------------
+                                              8.379392   slack (MET)
+
+
+
+
+===========================================================================
+report_checks --slack_max -0.01
+============================================================================
+======================= min_ff_n40C_3v60 Corner ===================================
+
+No paths found.
+
+
+===========================================================================
+ report_check_types -max_slew -max_cap -max_fanout -violators
+============================================================================
+======================= min_ff_n40C_3v60 Corner ===================================
+
+
+
+===========================================================================
+report_parasitic_annotation -report_unannotated
+============================================================================
+Found 3 unannotated drivers.
+ clk
+ ena
+ rst_n
+Found 0 partially unannotated drivers.
+
+===========================================================================
+max slew violation count 0
+max fanout violation count 0
+max cap violation count 0
+============================================================================
+
+===========================================================================
+check_setup -verbose -unconstrained_endpoints -multiple_clock -no_clock -no_input_delay -loops -generated_clocks
+===========================================================================

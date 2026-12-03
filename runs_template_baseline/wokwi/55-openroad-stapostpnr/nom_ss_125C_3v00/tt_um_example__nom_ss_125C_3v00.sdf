@@ -1,0 +1,826 @@
+(DELAYFILE
+ (SDFVERSION "3.0")
+ (DESIGN "tt_um_example")
+ (DATE "Thu Dec  3 20:05:40 2026")
+ (VENDOR "Parallax")
+ (PROGRAM "STA")
+ (VERSION "2.7.0")
+ (DIVIDER .)
+ (TIMESCALE 1ns)
+ (CELL
+  (CELLTYPE "tt_um_example")
+  (INSTANCE)
+  (DELAY
+   (ABSOLUTE
+    (INTERCONNECT ui_in[7] input8.I (0.114:0.114:0.114) (0.059:0.059:0.059))
+    (INTERCONNECT ui_in[6] input7.I (0.139:0.139:0.139) (0.072:0.072:0.072))
+    (INTERCONNECT ui_in[5] input6.I (0.112:0.112:0.112) (0.058:0.058:0.058))
+    (INTERCONNECT ui_in[4] input5.I (0.107:0.107:0.107) (0.055:0.055:0.055))
+    (INTERCONNECT ui_in[3] input4.I (0.115:0.115:0.115) (0.059:0.059:0.059))
+    (INTERCONNECT ui_in[2] input3.I (0.091:0.091:0.091) (0.047:0.047:0.047))
+    (INTERCONNECT ui_in[1] input2.I (0.100:0.100:0.100) (0.051:0.051:0.051))
+    (INTERCONNECT ui_in[0] input1.I (0.104:0.104:0.104) (0.054:0.054:0.054))
+    (INTERCONNECT uio_in[7] input16.I (0.089:0.089:0.089) (0.046:0.046:0.046))
+    (INTERCONNECT uio_in[6] input15.I (0.116:0.116:0.116) (0.060:0.060:0.060))
+    (INTERCONNECT uio_in[5] input14.I (0.110:0.110:0.110) (0.057:0.057:0.057))
+    (INTERCONNECT uio_in[4] input13.I (0.097:0.097:0.097) (0.050:0.050:0.050))
+    (INTERCONNECT uio_in[3] input12.I (0.169:0.169:0.169) (0.087:0.087:0.087))
+    (INTERCONNECT uio_in[2] input11.I (0.180:0.180:0.180) (0.093:0.093:0.093))
+    (INTERCONNECT uio_in[1] input10.I (0.164:0.164:0.164) (0.085:0.085:0.085))
+    (INTERCONNECT uio_in[0] input9.I (0.147:0.147:0.147) (0.076:0.076:0.076))
+    (INTERCONNECT _28_.Z _33_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _28_.Z _34_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _28_.Z _35_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _29_.Z uo_out[0] (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT _30_.Z _35_.B (0.000:0.000:0.000))
+    (INTERCONNECT _31_.ZN _36_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _32_.Z _33_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _32_.Z _34_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _32_.Z _35_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _33_.ZN _36_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _34_.Z uo_out[1] (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT _35_.ZN _47_.B2 (0.000:0.000:0.000))
+    (INTERCONNECT _36_.ZN _39_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _36_.ZN _40_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _37_.ZN _41_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _37_.ZN _47_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _38_.Z _39_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _38_.Z _40_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _38_.Z _46_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _39_.ZN _41_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _40_.Z uo_out[2] (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT _41_.ZN _45_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _42_.ZN _47_.C (0.001:0.001:0.001))
+    (INTERCONNECT _43_.ZN _47_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT _44_.Z _45_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _44_.Z _46_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _45_.Z uo_out[3] (0.004:0.004:0.004) (0.004:0.004:0.004))
+    (INTERCONNECT _46_.ZN _47_.B1 (0.000:0.000:0.000))
+    (INTERCONNECT _47_.ZN _50_.A1 (0.001:0.001:0.001))
+    (INTERCONNECT _47_.ZN _51_.A1 (0.001:0.001:0.001))
+    (INTERCONNECT _47_.ZN _58_.B1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT _48_.ZN _52_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _48_.ZN _57_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _49_.Z _50_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _49_.Z _51_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _49_.Z _56_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _50_.ZN _52_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _51_.Z uo_out[4] (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT _52_.ZN _55_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _53_.ZN _57_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _54_.Z _55_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _54_.Z _56_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _55_.Z uo_out[5] (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT _56_.Z _58_.B2 (0.000:0.000:0.000))
+    (INTERCONNECT _57_.ZN _58_.C (0.000:0.000:0.000))
+    (INTERCONNECT _58_.ZN _61_.A3 (0.000:0.000:0.000))
+    (INTERCONNECT _58_.ZN _62_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT _59_.ZN _62_.B (0.000:0.000:0.000))
+    (INTERCONNECT _60_.ZN _62_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT _61_.ZN uo_out[6] (0.002:0.002:0.002) (0.002:0.002:0.002))
+    (INTERCONNECT _62_.ZN _63_.A3 (0.000:0.000:0.000))
+    (INTERCONNECT _63_.Z uo_out[7] (0.003:0.003:0.003) (0.003:0.003:0.003))
+    (INTERCONNECT input1.Z _28_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input1.Z _29_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input10.Z _30_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input10.Z _31_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input10.Z _32_.A2 (0.000:0.000:0.000))
+    (INTERCONNECT input11.Z _37_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input11.Z _38_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input12.Z _42_.A1 (0.001:0.001:0.001))
+    (INTERCONNECT input12.Z _43_.A1 (0.001:0.001:0.001))
+    (INTERCONNECT input12.Z _44_.A1 (0.001:0.001:0.001))
+    (INTERCONNECT input13.Z _48_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input13.Z _49_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input14.Z _53_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input14.Z _54_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input14.Z _58_.A1 (0.001:0.001:0.001))
+    (INTERCONNECT input15.Z _59_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input15.Z _60_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input15.Z _61_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input16.Z _63_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input2.Z _30_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input2.Z _31_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input2.Z _32_.A1 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input3.Z _37_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input3.Z _38_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input4.Z _42_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input4.Z _43_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input4.Z _44_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input5.Z _48_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input5.Z _49_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input6.Z _53_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input6.Z _54_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input6.Z _58_.A2 (0.001:0.001:0.001) (0.001:0.001:0.001))
+    (INTERCONNECT input7.Z _59_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input7.Z _60_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input7.Z _61_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input8.Z _63_.A2 (0.001:0.001:0.001))
+    (INTERCONNECT input9.Z _28_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT input9.Z _29_.A1 (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example.ZN uio_oe[0] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_17.ZN uio_oe[1] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_18.ZN uio_oe[2] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_19.ZN uio_oe[3] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_20.ZN uio_oe[4] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_21.ZN uio_oe[5] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_22.ZN uio_oe[6] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_23.ZN uio_oe[7] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_24.ZN uio_out[0] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_25.ZN uio_out[1] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_26.ZN uio_out[2] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_27.ZN uio_out[3] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_28.ZN uio_out[4] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_29.ZN uio_out[5] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_30.ZN uio_out[6] (0.000:0.000:0.000))
+    (INTERCONNECT tt_um_example_31.ZN uio_out[7] (0.000:0.000:0.000))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__and2_2")
+  (INSTANCE _28_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.167:1.167:1.167) (1.079:1.079:1.079))
+    (IOPATH A2 Z (1.176:1.176:1.176) (1.203:1.203:1.203))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_2")
+  (INSTANCE _29_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.811:1.811:1.811) (1.970:1.970:1.970))
+    (IOPATH A1 Z (2.609:2.609:2.609) (2.023:2.023:2.023))
+    (IOPATH A2 Z (1.950:1.950:1.950) (2.045:2.045:2.045))
+    (IOPATH A2 Z (2.537:2.537:2.537) (2.110:2.110:2.110))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__and2_1")
+  (INSTANCE _30_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.304:1.304:1.304) (1.053:1.053:1.053))
+    (IOPATH A2 Z (1.296:1.296:1.296) (1.153:1.153:1.153))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _31_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.458:0.458:0.458) (0.395:0.395:0.395))
+    (IOPATH A2 ZN (0.554:0.554:0.554) (0.392:0.392:0.392))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_2")
+  (INSTANCE _32_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.299:1.299:1.299) (1.537:1.537:1.537))
+    (IOPATH A1 Z (1.980:1.980:1.980) (1.719:1.719:1.719))
+    (IOPATH A2 Z (1.321:1.321:1.321) (1.569:1.569:1.569))
+    (IOPATH A2 Z (1.814:1.814:1.814) (1.736:1.736:1.736))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _33_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.507:0.508:0.509) (0.451:0.451:0.451))
+    (IOPATH A2 ZN (0.573:0.595:0.617) (0.427:0.428:0.428))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_2")
+  (INSTANCE _34_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.853:1.853:1.854) (1.904:1.905:1.906))
+    (IOPATH A1 Z (2.542:2.544:2.545) (2.045:2.046:2.046))
+    (IOPATH A2 Z (1.935:1.935:1.936) (1.985:1.998:2.012))
+    (IOPATH A2 Z (2.432:2.455:2.478) (2.088:2.089:2.089))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__aoi21_4")
+  (INSTANCE _35_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.668:0.689:0.710) (0.414:0.414:0.414))
+    (IOPATH A2 ZN (0.761:0.762:0.763) (0.388:0.388:0.388))
+    (IOPATH B ZN (0.903:0.904:0.904) (0.587:0.587:0.588))
+    (COND A1===1'b1 && A2===1'b0
+     (IOPATH B ZN (0.903:0.904:0.904) (0.542:0.543:0.543)))
+    (COND A1===1'b0 && A2===1'b1
+     (IOPATH B ZN (0.786:0.787:0.787) (0.534:0.534:0.534)))
+    (COND A1===1'b0 && A2===1'b0
+     (IOPATH B ZN (0.676:0.677:0.678) (0.587:0.587:0.588)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _36_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.754:0.754:0.755) (0.605:0.614:0.623))
+    (IOPATH A2 ZN (0.813:0.818:0.824) (0.615:0.621:0.627))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _37_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (1.170:1.170:1.170) (0.957:0.957:0.957))
+    (IOPATH A2 ZN (1.266:1.266:1.266) (0.947:0.947:0.947))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_2")
+  (INSTANCE _38_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.143:1.143:1.143) (1.508:1.508:1.508))
+    (IOPATH A1 Z (1.933:1.933:1.933) (1.631:1.631:1.631))
+    (IOPATH A2 Z (1.265:1.265:1.265) (1.574:1.574:1.574))
+    (IOPATH A2 Z (1.852:1.852:1.852) (1.708:1.708:1.708))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _39_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.510:0.512:0.514) (0.391:0.396:0.400))
+    (IOPATH A2 ZN (0.487:0.507:0.527) (0.356:0.356:0.356))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_2")
+  (INSTANCE _40_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.832:1.839:1.847) (1.958:1.960:1.963))
+    (IOPATH A1 Z (2.596:2.598:2.600) (2.033:2.037:2.040))
+    (IOPATH A2 Z (1.868:1.869:1.869) (1.950:1.963:1.976))
+    (IOPATH A2 Z (2.374:2.396:2.418) (2.044:2.045:2.045))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _41_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.817:0.817:0.818) (0.611:0.614:0.617))
+    (IOPATH A2 ZN (0.596:0.611:0.625) (0.457:0.458:0.460))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _42_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.909:0.909:0.909) (0.833:0.833:0.833))
+    (IOPATH A2 ZN (1.020:1.020:1.020) (0.815:0.815:0.815))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nor2_1")
+  (INSTANCE _43_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (1.469:1.469:1.469) (0.800:0.800:0.800))
+    (IOPATH A2 ZN (1.554:1.554:1.554) (0.927:0.927:0.927))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_1")
+  (INSTANCE _44_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.997:1.997:1.997) (1.771:1.771:1.771))
+    (IOPATH A1 Z (1.443:1.443:1.443) (0.842:0.842:0.842))
+    (IOPATH A2 Z (1.897:1.897:1.897) (1.780:1.780:1.780))
+    (IOPATH A2 Z (1.596:1.596:1.596) (0.823:0.823:0.823))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_2")
+  (INSTANCE _45_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.810:1.815:1.819) (1.898:1.934:1.969))
+    (IOPATH A1 Z (2.534:2.575:2.616) (2.025:2.027:2.029))
+    (IOPATH A2 Z (2.116:2.125:2.134) (2.040:2.057:2.075))
+    (IOPATH A2 Z (2.527:2.557:2.588) (2.225:2.232:2.238))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_2")
+  (INSTANCE _46_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.699:0.728:0.758) (0.674:0.680:0.686))
+    (IOPATH A2 ZN (0.629:0.651:0.674) (0.489:0.490:0.490))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__oai221_4")
+  (INSTANCE _47_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (1.296:1.297:1.297) (0.911:0.916:0.922))
+    (COND B1===1'b1 && B2===1'b1
+     (IOPATH A1 ZN (1.296:1.297:1.297) (0.737:0.741:0.745)))
+    (COND B1===1'b1 && B2===1'b0
+     (IOPATH A1 ZN (1.299:1.299:1.300) (0.806:0.811:0.815)))
+    (COND B1===1'b0 && B2===1'b1
+     (IOPATH A1 ZN (1.306:1.306:1.307) (0.911:0.916:0.922)))
+    (IOPATH A2 ZN (1.215:1.227:1.239) (1.115:1.116:1.116))
+    (COND B1===1'b1 && B2===1'b1
+     (IOPATH A2 ZN (1.215:1.227:1.239) (0.909:0.909:0.909)))
+    (COND B1===1'b1 && B2===1'b0
+     (IOPATH A2 ZN (1.218:1.230:1.242) (0.999:0.999:0.999)))
+    (COND B1===1'b0 && B2===1'b1
+     (IOPATH A2 ZN (1.226:1.238:1.250) (1.115:1.116:1.116)))
+    (IOPATH B1 ZN (1.612:1.662:1.712) (0.893:0.894:0.896))
+    (COND A1===1'b1 && A2===1'b1
+     (IOPATH B1 ZN (1.612:1.662:1.712) (0.716:0.718:0.719)))
+    (COND A1===1'b1 && A2===1'b0
+     (IOPATH B1 ZN (1.524:1.574:1.624) (0.801:0.802:0.803)))
+    (COND A1===1'b0 && A2===1'b1
+     (IOPATH B1 ZN (1.534:1.584:1.634) (0.893:0.894:0.896)))
+    (IOPATH B2 ZN (1.645:1.666:1.687) (0.972:0.986:1.000))
+    (COND A1===1'b1 && A2===1'b1
+     (IOPATH B2 ZN (1.645:1.666:1.687) (0.780:0.796:0.812)))
+    (COND A1===1'b1 && A2===1'b0
+     (IOPATH B2 ZN (1.558:1.579:1.599) (0.878:0.892:0.905)))
+    (COND A1===1'b0 && A2===1'b1
+     (IOPATH B2 ZN (1.567:1.588:1.608) (0.972:0.986:1.000)))
+    (IOPATH C ZN (1.074:1.078:1.082) (0.995:1.001:1.007))
+    (COND A1===1'b1 && A2===1'b1 && B1===1'b1 && B2===1'b1
+     (IOPATH C ZN (1.074:1.078:1.082) (0.661:0.668:0.675)))
+    (COND A1===1'b1 && A2===1'b1 && B1===1'b1 && B2===1'b0
+     (IOPATH C ZN (1.077:1.080:1.084) (0.751:0.758:0.765)))
+    (COND A1===1'b1 && A2===1'b1 && B1===1'b0 && B2===1'b1
+     (IOPATH C ZN (1.081:1.085:1.089) (0.834:0.841:0.849)))
+    (COND A1===1'b1 && A2===1'b0 && B1===1'b1 && B2===1'b1
+     (IOPATH C ZN (1.028:1.032:1.036) (0.711:0.716:0.721)))
+    (COND A1===1'b1 && A2===1'b0 && B1===1'b1 && B2===1'b0
+     (IOPATH C ZN (1.030:1.034:1.038) (0.803:0.809:0.814)))
+    (COND A1===1'b1 && A2===1'b0 && B1===1'b0 && B2===1'b1
+     (IOPATH C ZN (1.035:1.039:1.043) (0.899:0.905:0.911)))
+    (COND A1===1'b0 && A2===1'b1 && B1===1'b1 && B2===1'b1
+     (IOPATH C ZN (1.033:1.037:1.041) (0.794:0.799:0.805)))
+    (COND A1===1'b0 && A2===1'b1 && B1===1'b1 && B2===1'b0
+     (IOPATH C ZN (1.035:1.039:1.043) (0.900:0.906:0.912)))
+    (COND A1===1'b0 && A2===1'b1 && B1===1'b0 && B2===1'b1
+     (IOPATH C ZN (1.040:1.044:1.048) (0.995:1.001:1.007)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _48_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.719:0.719:0.719) (0.564:0.564:0.564))
+    (IOPATH A2 ZN (0.822:0.822:0.822) (0.559:0.559:0.559))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_1")
+  (INSTANCE _49_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.921:1.921:1.921) (1.792:1.792:1.792))
+    (IOPATH A1 Z (1.449:1.449:1.449) (0.764:0.764:0.764))
+    (IOPATH A2 Z (1.828:1.828:1.828) (1.808:1.808:1.808))
+    (IOPATH A2 Z (1.594:1.594:1.594) (0.761:0.761:0.761))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _50_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.546:0.626:0.706) (0.456:0.496:0.537))
+    (IOPATH A2 ZN (0.644:0.657:0.671) (0.458:0.460:0.462))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_2")
+  (INSTANCE _51_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.802:1.874:1.946) (1.910:1.996:2.083))
+    (IOPATH A1 Z (2.524:2.622:2.720) (2.015:2.051:2.087))
+    (IOPATH A2 Z (2.025:2.034:2.044) (1.986:1.995:2.003))
+    (IOPATH A2 Z (2.440:2.454:2.469) (2.174:2.181:2.187))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _52_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.626:0.627:0.627) (0.508:0.515:0.522))
+    (IOPATH A2 ZN (0.642:0.682:0.722) (0.461:0.467:0.473))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nor2_1")
+  (INSTANCE _53_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.727:0.727:0.727) (0.422:0.422:0.422))
+    (IOPATH A2 ZN (0.763:0.763:0.763) (0.540:0.540:0.540))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_1")
+  (INSTANCE _54_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.653:1.653:1.653) (1.699:1.699:1.699))
+    (IOPATH A1 Z (1.141:1.141:1.141) (0.726:0.726:0.726))
+    (IOPATH A2 Z (1.522:1.522:1.522) (1.735:1.735:1.735))
+    (IOPATH A2 Z (1.291:1.291:1.291) (0.657:0.657:0.657))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor2_2")
+  (INSTANCE _55_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.727:1.735:1.743) (1.854:1.866:1.878))
+    (IOPATH A1 Z (2.461:2.475:2.489) (1.980:1.984:1.988))
+    (IOPATH A2 Z (1.952:1.962:1.972) (1.964:1.985:2.006))
+    (IOPATH A2 Z (2.402:2.437:2.473) (2.120:2.127:2.134))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__and2_1")
+  (INSTANCE _56_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (1.445:1.452:1.459) (1.150:1.165:1.179))
+    (IOPATH A2 Z (1.314:1.318:1.323) (1.161:1.198:1.235))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nor2_1")
+  (INSTANCE _57_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (1.251:1.252:1.252) (0.624:0.633:0.643))
+    (IOPATH A2 ZN (1.285:1.294:1.303) (0.683:0.684:0.685))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__aoi221_4")
+  (INSTANCE _58_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (1.238:1.238:1.238) (0.557:0.557:0.557))
+    (COND B1===1'b1 && B2===1'b0
+     (IOPATH A1 ZN (1.238:1.238:1.238) (0.557:0.557:0.557)))
+    (COND B1===1'b0 && B2===1'b1
+     (IOPATH A1 ZN (1.058:1.058:1.058) (0.545:0.545:0.545)))
+    (COND B1===1'b0 && B2===1'b0
+     (IOPATH A1 ZN (0.956:0.956:0.956) (0.544:0.544:0.544)))
+    (IOPATH A2 ZN (1.442:1.442:1.442) (0.502:0.502:0.502))
+    (COND B1===1'b1 && B2===1'b0
+     (IOPATH A2 ZN (1.442:1.442:1.442) (0.502:0.502:0.502)))
+    (COND B1===1'b0 && B2===1'b1
+     (IOPATH A2 ZN (1.261:1.261:1.261) (0.492:0.492:0.492)))
+    (COND B1===1'b0 && B2===1'b0
+     (IOPATH A2 ZN (1.128:1.128:1.128) (0.490:0.490:0.490)))
+    (IOPATH B1 ZN (1.639:1.689:1.738) (0.725:0.813:0.902))
+    (COND A1===1'b1 && A2===1'b0
+     (IOPATH B1 ZN (1.639:1.689:1.738) (0.661:0.742:0.823)))
+    (COND A1===1'b0 && A2===1'b1
+     (IOPATH B1 ZN (1.452:1.501:1.551) (0.651:0.728:0.805)))
+    (COND A1===1'b0 && A2===1'b0
+     (IOPATH B1 ZN (1.307:1.358:1.410) (0.725:0.813:0.902)))
+    (IOPATH B2 ZN (1.781:1.782:1.782) (0.658:0.659:0.660))
+    (COND A1===1'b1 && A2===1'b0
+     (IOPATH B2 ZN (1.781:1.782:1.782) (0.596:0.597:0.597)))
+    (COND A1===1'b0 && A2===1'b1
+     (IOPATH B2 ZN (1.597:1.598:1.598) (0.586:0.587:0.588)))
+    (COND A1===1'b0 && A2===1'b0
+     (IOPATH B2 ZN (1.425:1.425:1.426) (0.658:0.659:0.660)))
+    (IOPATH C ZN (1.645:1.650:1.656) (0.774:0.774:0.774))
+    (COND A1===1'b1 && A2===1'b0 && B1===1'b1 && B2===1'b0
+     (IOPATH C ZN (1.645:1.650:1.656) (0.733:0.733:0.733)))
+    (COND A1===1'b1 && A2===1'b0 && B1===1'b0 && B2===1'b1
+     (IOPATH C ZN (1.459:1.464:1.470) (0.720:0.720:0.720)))
+    (COND A1===1'b1 && A2===1'b0 && B1===1'b0 && B2===1'b0
+     (IOPATH C ZN (1.222:1.228:1.234) (0.718:0.718:0.718)))
+    (COND A1===1'b0 && A2===1'b1 && B1===1'b1 && B2===1'b0
+     (IOPATH C ZN (1.461:1.466:1.472) (0.719:0.719:0.720)))
+    (COND A1===1'b0 && A2===1'b1 && B1===1'b0 && B2===1'b1
+     (IOPATH C ZN (1.276:1.281:1.287) (0.707:0.707:0.707)))
+    (COND A1===1'b0 && A2===1'b1 && B1===1'b0 && B2===1'b0
+     (IOPATH C ZN (1.074:1.080:1.086) (0.705:0.705:0.705)))
+    (COND A1===1'b0 && A2===1'b0 && B1===1'b1 && B2===1'b0
+     (IOPATH C ZN (1.296:1.302:1.309) (0.788:0.788:0.788)))
+    (COND A1===1'b0 && A2===1'b0 && B1===1'b0 && B2===1'b1
+     (IOPATH C ZN (1.137:1.144:1.150) (0.775:0.775:0.776)))
+    (COND A1===1'b0 && A2===1'b0 && B1===1'b0 && B2===1'b0
+     (IOPATH C ZN (0.947:0.953:0.960) (0.774:0.774:0.774)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nand2_1")
+  (INSTANCE _59_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.589:0.589:0.589) (0.441:0.441:0.441))
+    (IOPATH A2 ZN (0.718:0.718:0.718) (0.437:0.437:0.437))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__nor2_1")
+  (INSTANCE _60_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.762:0.762:0.762) (0.406:0.406:0.406))
+    (IOPATH A2 ZN (0.821:0.821:0.821) (0.525:0.525:0.525))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xnor3_2")
+  (INSTANCE _61_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (3.567:3.567:3.567) (3.639:3.639:3.639))
+    (COND A2===1'b1 && A3===1'b0
+     (IOPATH A1 ZN (3.567:3.567:3.567) (3.639:3.639:3.639)))
+    (COND A2===1'b0 && A3===1'b1
+     (IOPATH A1 ZN (3.761:3.761:3.761) (3.717:3.717:3.717)))
+    (IOPATH A1 ZN (4.584:4.584:4.584) (4.047:4.047:4.047))
+    (COND A2===1'b1 && A3===1'b1
+     (IOPATH A1 ZN (3.348:3.348:3.348) (2.691:2.691:2.691)))
+    (COND A2===1'b0 && A3===1'b0
+     (IOPATH A1 ZN (4.584:4.584:4.584) (4.047:4.047:4.047)))
+    (IOPATH A2 ZN (3.560:3.560:3.560) (3.757:3.757:3.757))
+    (COND A1===1'b1 && A3===1'b0
+     (IOPATH A2 ZN (3.560:3.560:3.560) (3.809:3.809:3.809)))
+    (COND A1===1'b0 && A3===1'b1
+     (IOPATH A2 ZN (3.665:3.665:3.665) (3.757:3.757:3.757)))
+    (IOPATH A2 ZN (4.624:4.624:4.624) (3.956:3.956:3.956))
+    (COND A1===1'b1 && A3===1'b1
+     (IOPATH A2 ZN (3.522:3.522:3.522) (2.683:2.683:2.683)))
+    (COND A1===1'b0 && A3===1'b0
+     (IOPATH A2 ZN (4.624:4.624:4.624) (3.956:3.956:3.956)))
+    (IOPATH A3 ZN (1.826:1.878:1.930) (1.765:1.835:1.905))
+    (COND A1===1'b1 && A2===1'b0
+     (IOPATH A3 ZN (1.826:1.878:1.930) (1.765:1.835:1.905)))
+    (COND A1===1'b0 && A2===1'b1
+     (IOPATH A3 ZN (1.826:1.878:1.930) (1.765:1.835:1.905)))
+    (IOPATH A3 ZN (2.780:2.830:2.879) (2.344:2.370:2.397))
+    (COND A1===1'b1 && A2===1'b1
+     (IOPATH A3 ZN (2.783:2.833:2.882) (2.344:2.370:2.397)))
+    (COND A1===1'b0 && A2===1'b0
+     (IOPATH A3 ZN (2.780:2.830:2.879) (2.338:2.365:2.391)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__oai21_1")
+  (INSTANCE _62_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 ZN (0.857:0.926:0.996) (0.521:0.555:0.589))
+    (IOPATH A2 ZN (0.851:0.864:0.876) (0.550:0.552:0.554))
+    (IOPATH B ZN (0.711:0.713:0.716) (0.562:0.567:0.573))
+    (COND A1===1'b1 && A2===1'b1
+     (IOPATH B ZN (0.711:0.713:0.716) (0.441:0.447:0.453)))
+    (COND A1===1'b1 && A2===1'b0
+     (IOPATH B ZN (0.669:0.671:0.674) (0.497:0.502:0.507)))
+    (COND A1===1'b0 && A2===1'b1
+     (IOPATH B ZN (0.674:0.676:0.678) (0.562:0.567:0.573)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__xor3_2")
+  (INSTANCE _63_)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH A1 Z (3.857:3.857:3.857) (3.772:3.772:3.772))
+    (COND A2===1'b1 && A3===1'b1
+     (IOPATH A1 Z (3.054:3.054:3.054) (3.554:3.554:3.554)))
+    (COND A2===1'b0 && A3===1'b0
+     (IOPATH A1 Z (3.857:3.857:3.857) (3.772:3.772:3.772)))
+    (IOPATH A1 Z (4.223:4.223:4.223) (4.019:4.019:4.019))
+    (COND A2===1'b1 && A3===1'b0
+     (IOPATH A1 Z (3.389:3.389:3.389) (2.590:2.590:2.590)))
+    (COND A2===1'b0 && A3===1'b1
+     (IOPATH A1 Z (4.223:4.223:4.223) (4.018:4.018:4.018)))
+    (IOPATH A2 Z (3.780:3.780:3.780) (3.804:3.804:3.804))
+    (COND A1===1'b1 && A3===1'b1
+     (IOPATH A2 Z (3.099:3.099:3.099) (3.748:3.748:3.748)))
+    (COND A1===1'b0 && A3===1'b0
+     (IOPATH A2 Z (3.780:3.780:3.780) (3.804:3.804:3.804)))
+    (IOPATH A2 Z (4.254:4.254:4.254) (3.945:3.945:3.945))
+    (COND A1===1'b1 && A3===1'b0
+     (IOPATH A2 Z (3.587:3.587:3.587) (2.633:2.633:2.633)))
+    (COND A1===1'b0 && A3===1'b1
+     (IOPATH A2 Z (4.254:4.254:4.254) (3.944:3.944:3.944)))
+    (IOPATH A3 Z (1.764:1.800:1.836) (1.830:1.886:1.942))
+    (COND A1===1'b1 && A2===1'b1
+     (IOPATH A3 Z (1.764:1.800:1.836) (1.830:1.886:1.942)))
+    (COND A1===1'b0 && A2===1'b0
+     (IOPATH A3 Z (1.764:1.800:1.836) (1.830:1.886:1.942)))
+    (IOPATH A3 Z (2.427:2.493:2.560) (1.989:2.005:2.021))
+    (COND A1===1'b1 && A2===1'b0
+     (IOPATH A3 Z (2.427:2.493:2.560) (1.989:2.005:2.021)))
+    (COND A1===1'b0 && A2===1'b1
+     (IOPATH A3 Z (2.427:2.494:2.560) (1.989:2.005:2.021)))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input1)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.219:3.219:3.219) (3.452:3.452:3.452))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__buf_1")
+  (INSTANCE input10)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (0.937:0.937:0.937) (0.900:0.900:0.900))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input11)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.091:3.091:3.091) (3.339:3.339:3.339))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__buf_1")
+  (INSTANCE input12)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (1.062:1.062:1.062) (0.974:0.974:0.974))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input13)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.008:3.008:3.008) (3.270:3.270:3.270))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__buf_1")
+  (INSTANCE input14)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (1.434:1.434:1.434) (1.178:1.178:1.178))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input15)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.107:3.107:3.107) (3.355:3.355:3.355))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input16)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (2.766:2.766:2.766) (3.035:3.035:3.035))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__buf_1")
+  (INSTANCE input2)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (1.096:1.096:1.096) (0.991:0.991:0.991))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input3)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.206:3.206:3.206) (3.440:3.440:3.440))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__buf_1")
+  (INSTANCE input4)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (1.246:1.246:1.246) (1.077:1.077:1.077))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input5)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.167:3.167:3.167) (3.407:3.407:3.407))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__buf_1")
+  (INSTANCE input6)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (1.601:1.601:1.601) (1.268:1.268:1.268))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input7)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.348:3.348:3.348) (3.561:3.561:3.561))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input8)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.079:3.079:3.079) (3.332:3.332:3.332))
+   )
+  )
+ )
+ (CELL
+  (CELLTYPE "gf180mcu_fd_sc_mcu7t5v0__dlyb_1")
+  (INSTANCE input9)
+  (DELAY
+   (ABSOLUTE
+    (IOPATH I Z (3.049:3.049:3.049) (3.304:3.304:3.304))
+   )
+  )
+ )
+)

@@ -1,0 +1,7 @@
+- cell: tt_um_example
+  inout: []
+  input:
+  - clk
+  - ena
+  - rst_n
+  output: []

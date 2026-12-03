@@ -102,7 +102,7 @@ class Scoreboard:
         self.aligned = True
         got = self.sample()
         for k, e in exp.items():
-            if e is None:
+            if e is None or got[k] is None:   # got None = signal not observable (gate-level)
                 continue
             assert got[k] == e, (
                 f"cycle {self.cycles}: {k} dut={got[k]} exp={e} inp={inp} "

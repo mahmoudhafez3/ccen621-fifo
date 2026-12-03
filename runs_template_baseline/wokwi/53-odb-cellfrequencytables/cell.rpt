@@ -1,0 +1,30 @@
+                                                                        Cells by Master                                                                         
+┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Cell                                                                                                                                ┃ Count                  ┃
+┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━┩
+│ gf180mcu_fd_sc_mcu7t5v0__and2_1                                                                                                     │ 2                      │
+│ gf180mcu_fd_sc_mcu7t5v0__and2_2                                                                                                     │ 1                      │
+│ gf180mcu_fd_sc_mcu7t5v0__aoi21_4                                                                                                    │ 1                      │
+│ gf180mcu_fd_sc_mcu7t5v0__aoi221_4                                                                                                   │ 1                      │
+│ gf180mcu_fd_sc_mcu7t5v0__buf_1                                                                                                      │ 6                      │
+│ gf180mcu_fd_sc_mcu7t5v0__dlyb_1                                                                                                     │ 10                     │
+│ gf180mcu_fd_sc_mcu7t5v0__endcap                                                                                                     │ 78                     │
+│ gf180mcu_fd_sc_mcu7t5v0__fill_1                                                                                                     │ 76                     │
+│ gf180mcu_fd_sc_mcu7t5v0__fill_2                                                                                                     │ 46                     │
+│ gf180mcu_fd_sc_mcu7t5v0__fillcap_16                                                                                                 │ 14                     │
+│ gf180mcu_fd_sc_mcu7t5v0__fillcap_32                                                                                                 │ 61                     │
+│ gf180mcu_fd_sc_mcu7t5v0__fillcap_4                                                                                                  │ 304                    │
+│ gf180mcu_fd_sc_mcu7t5v0__fillcap_64                                                                                                 │ 282                    │
+│ gf180mcu_fd_sc_mcu7t5v0__fillcap_8                                                                                                  │ 61                     │
+│ gf180mcu_fd_sc_mcu7t5v0__filltie                                                                                                    │ 348                    │
+│ gf180mcu_fd_sc_mcu7t5v0__nand2_1                                                                                                    │ 11                     │
+│ gf180mcu_fd_sc_mcu7t5v0__nand2_2                                                                                                    │ 1                      │
+│ gf180mcu_fd_sc_mcu7t5v0__nor2_1                                                                                                     │ 4                      │
+│ gf180mcu_fd_sc_mcu7t5v0__oai21_1                                                                                                    │ 1                      │
+│ gf180mcu_fd_sc_mcu7t5v0__oai221_4                                                                                                   │ 1                      │
+│ gf180mcu_fd_sc_mcu7t5v0__tiel                                                                                                       │ 16                     │
+│ gf180mcu_fd_sc_mcu7t5v0__xnor3_2                                                                                                    │ 1                      │
+│ gf180mcu_fd_sc_mcu7t5v0__xor2_1                                                                                                     │ 3                      │
+│ gf180mcu_fd_sc_mcu7t5v0__xor2_2                                                                                                     │ 8                      │
+│ gf180mcu_fd_sc_mcu7t5v0__xor3_2                                                                                                     │ 1                      │
+└─────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┴────────────────────────┘

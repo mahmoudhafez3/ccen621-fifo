@@ -1,0 +1,29 @@
+87. Printing statistics.
+
+=== tt_um_example ===
+
+        +----------Local Count, excluding submodules.
+        | 
+       40 wires
+       75 wire bits
+        8 public wires
+       43 public wire bits
+        8 ports
+       43 port bits
+       40 cells
+       10   $_ANDNOT_
+        1   $_AND_
+        6   $_NAND_
+        5   $_NOR_
+        3   $_OR_
+        8   $_XNOR_
+        7   $_XOR_
+
+   Area for cell type $_ANDNOT_ is unknown!
+   Area for cell type $_AND_ is unknown!
+   Area for cell type $_NAND_ is unknown!
+   Area for cell type $_NOR_ is unknown!
+   Area for cell type $_OR_ is unknown!
+   Area for cell type $_XNOR_ is unknown!
+   Area for cell type $_XOR_ is unknown!
+
