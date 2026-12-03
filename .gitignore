@@ -18,3 +18,4 @@ test/*.fst
 test/__pycache__/
 test/tbkit/__pycache__/
 runns/
+tt/
