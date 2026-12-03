@@ -11,3 +11,10 @@ test/sim_build
 test/__pycache__/
 test/results.xml
 test/gate_level_netlist.v
+test/sim_build/
+test/results.xml
+test/coverage.json
+test/*.fst
+test/__pycache__/
+test/tbkit/__pycache__/
+runns/

@@ -1,27 +1,40 @@
 /*
- * Copyright (c) 2024 Your Name
+ * Copyright (c) 2026 mahmoudhafez3
  * SPDX-License-Identifier: Apache-2.0
+ *
+ * CCEN 621/785 FIFO track wrapper. Pin map (FIFO-specific):
+ *   ui_in[7:0]  = DIN        uo_out[7:0] = DOUT
+ *   uio[0]=full uio[1]=empty uio[2]=valid (out)   uio[3]=write uio[4]=read uio[5]=clear_err (in)
+ *   uio[6]=error uio[7]=almost_full (out)         uio_oe = 8'hC7
  */
-
 `default_nettype none
 
-module tt_um_example (
-    input  wire [7:0] ui_in,    // Dedicated inputs
-    output wire [7:0] uo_out,   // Dedicated outputs
-    input  wire [7:0] uio_in,   // IOs: Input path
-    output wire [7:0] uio_out,  // IOs: Output path
-    output wire [7:0] uio_oe,   // IOs: Enable path (active high: 0=input, 1=output)
-    input  wire       ena,      // always 1 when the design is powered, so you can ignore it
-    input  wire       clk,      // clock
-    input  wire       rst_n     // reset_n - low to reset
+module tt_um_ccen621_fifo (
+    input  wire [7:0] ui_in,
+    output wire [7:0] uo_out,
+    input  wire [7:0] uio_in,
+    output wire [7:0] uio_out,
+    output wire [7:0] uio_oe,
+    input  wire       ena,
+    input  wire       clk,
+    input  wire       rst_n
 );
 
-  // All output pins must be assigned. If not used, assign to 0.
-  assign uo_out  = ui_in + uio_in;  // Example: ou_out is the sum of ui_in and uio_in
-  assign uio_out = 0;
-  assign uio_oe  = 0;
+  wire [7:0] dout;
+  wire full, empty, valid, err, almost_full;
 
-  // List all unused inputs to prevent warnings
-  wire _unused = &{ena, clk, rst_n, 1'b0};
+  fifo8_core #(.WIDTH(8), .DEPTH(4), .AW(2)) u_fifo (
+      .clk(clk), .rst_n(rst_n),
+      .din(ui_in),
+      .wr_en(uio_in[3]), .rd_en(uio_in[4]), .clear_err(uio_in[5]),
+      .dout(dout), .full(full), .empty(empty), .valid(valid),
+      .err(err), .almost_full(almost_full)
+  );
+
+  assign uo_out  = dout;
+  assign uio_out = {almost_full, err, 3'b000, valid, empty, full};
+  assign uio_oe  = 8'b1100_0111;
+
+  wire _unused = &{ena, uio_in[7:6], uio_in[2:0], 1'b0};
 
 endmodule
